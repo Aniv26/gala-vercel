@@ -1,0 +1,1 @@
+{"framework":null,"rewrites":[{"source":"/","destination":"/api/gala"},{"source":"/admin","destination":"/api/gala?route=admin"},{"source":"/api/rsvp","destination":"/api/gala?route=rsvp"},{"source":"/api/excel","destination":"/api/gala?route=excel"}]}
